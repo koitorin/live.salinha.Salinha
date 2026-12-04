@@ -12,8 +12,12 @@
   </description>
   <launchable type="desktop-id">live.salinha.Salinha.desktop</launchable>
   <url type="homepage">https://salinha.live</url>
-  <content_rating type="oars-1.1" />
+  <content_rating type="oars-1.1"/>
   <releases>
-    <release version="1.0.59" date="2026-11-16" />
+    <release version="1.0.78" date="2026-12-02">
+      <url type="details">https://github.com/fystec/salinha-app/releases/tag/v1.0.78</url>
+      <description></description>
+    </release>
+    <release version="1.0.59" date="2026-11-16"/>
   </releases>
 </component>
