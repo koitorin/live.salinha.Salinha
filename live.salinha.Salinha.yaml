@@ -54,8 +54,8 @@ modules:
     sources:
       - type: file
         dest-filename: salinha_amd64.deb
-        url: https://github.com/fystec/salinha-app/releases/download/v1.0.75/salinha_amd64.deb
-        sha256: 84e94e2a15adc65d3725ade7daa8e5c66d3dc159f9f2b68ac23d9efd63d4e72a
+        url: https://github.com/fystec/salinha-app/releases/download/v1.0.78/salinha_amd64.deb
+        sha256: 77c35b9911890fe37884a5bb501b7f5ba1375706db17ce3f793019de4e6d620d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/fystec/salinha-app/releases/latest
